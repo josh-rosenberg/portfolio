@@ -5,7 +5,7 @@
    COLOUR white, dark ink, one soft blue field for the hero, blue accent, a touch of pencil yellow inside drawings only
    TYPE Hanken Grotesk, 18px body, 44px name, 600 headings
    LAYOUT hero band, intro left, marketplace drawing right; two wide feature cards; three smaller cards; phone stacks */
-:root{color-scheme:light dark;
+:root{--h1:clamp(32px,4.2vw,44px);--h2:clamp(24px,2.8vw,30px);--h3:clamp(20px,2.2vw,24px);color-scheme:light dark;
 --bg:light-dark(#ffffff,#13161c);
 --ink:light-dark(#1b1d22,#e9ebef);
 --soft:light-dark(#555b67,#adb3bf);
@@ -33,7 +33,7 @@ nav a.l{color:var(--soft);text-decoration:none;font-weight:500;font-size:17px;pa
 nav a.l:hover{color:var(--ink)}
 .hero{background:var(--field)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(40px,6vw,80px)}
-.hero h1{font-size:clamp(34px,4.4vw,46px)}
+.hero h1{font-size:var(--h1)}
 .hero .role{font-size:20px;color:var(--ink);font-weight:600;margin:8px 0 18px}
 .hero p.txt{max-width:56ch;margin-bottom:14px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;padding:0;list-style:none}
@@ -42,7 +42,7 @@ nav a.l:hover{color:var(--ink)}
 section.band{padding:clamp(48px,6vw,80px) 0}
 #about{background:var(--tint)}
 .sec-h{margin-bottom:28px}
-.sec-h h2{font-size:clamp(26px,3vw,32px)}
+.sec-h h2{font-size:var(--h2)}
 .sec-h p{color:var(--soft);margin-top:6px}
 .feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);background:var(--card);border:1px solid var(--rule);border-radius:18px;overflow:hidden}
 .feature+.feature{margin-top:24px}
@@ -50,7 +50,7 @@ section.band{padding:clamp(48px,6vw,80px) 0}
 .feature .pic svg{width:100%;max-width:360px;height:auto}
 .feature .txt{padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;gap:12px}
 .meta{font-size:15px;color:var(--soft)}
-.feature h3{font-size:clamp(22px,2.4vw,27px)}
+.feature h3{font-size:var(--h3)}
 .out{background:var(--tint);border-radius:10px;padding:12px 16px;font-size:16px}
 .out b{color:var(--blue);font-weight:600}
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:24px}
@@ -58,7 +58,7 @@ section.band{padding:clamp(48px,6vw,80px) 0}
 .card .pic{background:var(--tint);height:150px;display:grid;place-items:center;padding:16px}
 .card .pic svg{height:100%;width:auto}
 .card .txt{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px}
-.card h3{font-size:20px}
+.card h3{font-size:var(--h3)}
 .card p{font-size:17px;color:var(--soft)}
 .about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
 .about p{max-width:60ch;margin-bottom:14px}
@@ -68,7 +68,7 @@ section.band{padding:clamp(48px,6vw,80px) 0}
 .cv span{color:var(--soft);font-size:16px}
 footer{background:var(--field)}
 footer .wrap{padding-top:48px;padding-bottom:48px;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justify-content:space-between}
-footer h2{font-size:clamp(24px,3vw,30px)}
+footer h2{font-size:var(--h2)}
 footer p{color:var(--soft);margin-top:6px}
 .mail{font-weight:600;font-size:19px;overflow-wrap:anywhere}
 svg .ln{stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -90,13 +90,13 @@ svg text{font-family:"Hanken Grotesk",sans-serif;fill:var(--ink)}
 .cs{max-width:760px}
 .intro{background:var(--field)}
 .intro .wrap{padding-top:clamp(36px,5vw,64px);padding-bottom:clamp(36px,5vw,64px)}
-.intro h1{font-size:clamp(30px,4vw,42px);margin:10px 0 16px}
+.intro h1{font-size:var(--h1);margin:10px 0 16px}
 .intro p.lede{font-size:20px;max-width:60ch}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px;padding:0;list-style:none}
 .facts li{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px;font-size:16px}
 .facts b{display:block;font-size:14px;color:var(--soft);font-weight:600;margin-bottom:2px}
 .cs section{padding:clamp(36px,5vw,56px) 0 0}
-.cs h2{font-size:clamp(24px,2.8vw,28px);margin-bottom:14px}
+.cs h2{font-size:var(--h2);margin-bottom:14px}
 .cs p+p{margin-top:14px}
 .steps{list-style:none;padding:0;margin:0;counter-reset:s}
 .steps li{counter-increment:s;position:relative;padding:0 0 18px 48px}
@@ -120,7 +120,7 @@ mark{background:color-mix(in srgb,var(--pencil) 45%,transparent);color:inherit;p
 .next{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;margin:44px 0 56px;font-weight:600}
 .next .back{margin:0}
 .cvsec+.cvsec{margin-top:40px}
-.cvsec h2{font-size:clamp(22px,2.6vw,26px);margin-bottom:10px}
+.cvsec h2{font-size:var(--h2);margin-bottom:10px}
 .hero p.txt a{font-weight:600}
 .feature h3 a{color:var(--ink);text-decoration:none}
 .feature h3 a:hover{text-decoration:underline}
@@ -153,3 +153,4 @@ figure.diagram svg.tree{display:block;width:100%;height:auto;font-family:inherit
 footer:target{animation:ping 1.8s ease-out}
 @keyframes ping{0%,35%{background:color-mix(in srgb,var(--blue) 22%,var(--field))}100%{background:var(--field)}}
 @media(prefers-reduced-motion:reduce){footer:target{animation:none}}
+.intro .meta{display:block;font-size:14px;font-weight:600;letter-spacing:.02em}
