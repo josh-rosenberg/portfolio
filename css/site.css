@@ -173,3 +173,5 @@ nav a[aria-current=page]{color:var(--ink);font-weight:600}
 .grp .pct{font-size:14px;font-weight:600;text-align:right}
 .grp .pct.soft{color:var(--soft);font-weight:500}
 @media (max-width:640px){.grp{grid-template-columns:minmax(0,1fr) 64px 44px;gap:10px}.groupsfig .groups{padding:2px 12px}}
+.steps li:last-child{padding-bottom:0}
+figure + .steps{margin-top:32px}
