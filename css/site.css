@@ -28,9 +28,8 @@ p{margin:0}
 img,svg{max-width:100%}
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
 nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;padding-top:14px;padding-bottom:14px}
-nav .me{font-weight:700;color:var(--ink);text-decoration:none;margin-right:auto}
-nav a.l{color:var(--soft);text-decoration:none;font-weight:500;font-size:17px;padding:4px 0}
-nav a.l:hover{color:var(--ink)}
+nav a.me,nav a.l{color:var(--soft);text-decoration:none;font-weight:500;font-size:17px;padding:4px 0}
+nav a.me:hover,nav a.l:hover{color:var(--ink)}
 .hero{background:var(--field)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(40px,6vw,80px)}
 .hero h1{font-size:var(--h1)}
@@ -80,7 +79,7 @@ svg .gr{fill:var(--rule)}
 svg text{font-family:"Hanken Grotesk",sans-serif;fill:var(--ink)}
 @media(max-width:760px){.hero .wrap,.feature,.about{grid-template-columns:minmax(0,1fr)}.feature .pic{min-height:200px}.wall{max-width:420px}}
 @media(max-width:900px){.grid3{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){body{font-size:17px}nav a.l{font-size:16px}}
+@media(max-width:600px){body{font-size:17px}nav a.me,nav a.l{font-size:16px}}
 @media(prefers-reduced-motion:no-preference){.wall .pin{animation:drop .6s ease-out both}.wall .pin:nth-of-type(2){animation-delay:.1s}.wall .pin:nth-of-type(3){animation-delay:.2s}@keyframes drop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}}
 .card h3 a{color:var(--ink);text-decoration:none}
 .card h3 a:hover{text-decoration:underline}
@@ -154,3 +153,4 @@ footer:target{animation:ping 1.8s ease-out}
 @keyframes ping{0%,35%{background:color-mix(in srgb,var(--blue) 22%,var(--field))}100%{background:var(--field)}}
 @media(prefers-reduced-motion:reduce){footer:target{animation:none}}
 .intro .meta{display:block;font-size:14px;font-weight:600;letter-spacing:.02em}
+nav a[aria-current=page]{color:var(--ink);font-weight:600}
