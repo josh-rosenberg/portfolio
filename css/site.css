@@ -175,3 +175,7 @@ nav a[aria-current=page]{color:var(--ink);font-weight:600}
 @media (max-width:640px){.grp{grid-template-columns:minmax(0,1fr) 64px 44px;gap:10px}.groupsfig .groups{padding:2px 12px}}
 .steps li:last-child{padding-bottom:0}
 figure + .steps{margin-top:32px}
+.groups .gh{padding:14px 0 4px;font-size:17px}
+.grp.ghead{padding:6px 0 8px;border-top:0;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.grp.ghead span:last-child{grid-column:2/-1}
+.grp.ghead + .grp{border-top:1px solid var(--rule)}
