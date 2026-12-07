@@ -150,3 +150,6 @@ figure.pair figcaption{grid-column:1/-1;margin-top:0}
 figure.phone{max-width:320px;margin-left:auto;margin-right:auto;text-align:center}
 figure.phone img{border:0;border-radius:0;background:none}
 figure.diagram svg.tree{display:block;width:100%;height:auto;font-family:inherit;border:1px solid var(--rule);border-radius:12px;padding:8px;background:var(--card)}
+footer:target{animation:ping 1.8s ease-out}
+@keyframes ping{0%,35%{background:color-mix(in srgb,var(--blue) 22%,var(--field))}100%{background:var(--field)}}
+@media(prefers-reduced-motion:reduce){footer:target{animation:none}}
