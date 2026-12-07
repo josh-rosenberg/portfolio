@@ -154,3 +154,6 @@ footer:target{animation:ping 1.8s ease-out}
 @media(prefers-reduced-motion:reduce){footer:target{animation:none}}
 .intro .meta{display:block;font-size:14px;font-weight:600;letter-spacing:.02em}
 nav a[aria-current=page]{color:var(--ink);font-weight:600}
+.reach{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.li{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:19px}
+.li svg{width:22px;height:22px;fill:currentColor;flex:none}
