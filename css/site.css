@@ -89,7 +89,7 @@ svg text{font-family:"Hanken Grotesk",sans-serif;fill:var(--ink)}
 .cs{max-width:760px}
 .intro{background:var(--field)}
 .intro .wrap{padding-top:clamp(36px,5vw,64px);padding-bottom:clamp(36px,5vw,64px)}
-.intro h1{font-size:var(--h1);margin:10px 0 16px}
+.intro h1{font-size:var(--h1);margin:0 0 16px}
 .intro p.lede{font-size:20px;max-width:60ch}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px;padding:0;list-style:none}
 .facts li{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px;font-size:16px}
