@@ -20,9 +20,12 @@
     box.appendChild(closeBtn);
     box.appendChild(img);
     document.body.appendChild(box);
+    img.addEventListener('click', function (e) {
+      e.stopPropagation();
+      zoom(e);
+    });
     box.addEventListener('click', function (e) {
-      if (e.target === img) { zoom(e); return; }
-      close();
+      if (e.target !== img) close();
     });
     document.addEventListener('keydown', function (e) {
       if (!box.hidden && e.key === 'Escape') close();
@@ -30,13 +33,15 @@
   }
   function zoom(e) {
     if (box.classList.contains('zoom')) {
-      box.classList.remove('zoom'); img.style.width = ''; return;
+      box.classList.remove('zoom'); img.style.width = '';
+      box.setAttribute('aria-label', 'Image viewer'); return;
     }
     var r = img.getBoundingClientRect();
     var fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
     var w = Math.max(img.naturalWidth, r.width * 2);
     box.classList.add('zoom');
     img.style.width = w + 'px';
+    box.setAttribute('aria-label', 'Image viewer, zoomed in');
     box.scrollLeft = Math.max(0, fx * img.offsetWidth - box.clientWidth / 2);
     box.scrollTop = Math.max(0, fy * img.offsetHeight - box.clientHeight / 2);
   }
@@ -47,6 +52,7 @@
     img.alt = alt || '';
     box.classList.remove('zoom');
     img.style.width = '';
+    box.setAttribute('aria-label', 'Image viewer');
     box.hidden = false;
     document.documentElement.classList.add('lb-open');
     closeBtn.focus();
