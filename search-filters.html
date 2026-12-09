@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=2612082000">
+<link rel="stylesheet" href="css/site.css?v=2612090330">
 </head>
 <body>
 <nav aria-label="Main"><div class="wrap">
@@ -19,10 +19,159 @@
 
 <header class="intro"><div class="wrap"><div class="cs">
   <h1>Rebuilding search filters around how people think</h1>
-  <p class="lede">Full case study coming soon. In the meantime, <a href="#contact">get in touch</a> and I&rsquo;m glad to walk you through it.</p>
+  <p class="lede">Research kept showing that donors couldn&rsquo;t make sense of DonorsChoose&rsquo;s search filters, which had ballooned over several years. I led a multi-phase information architecture study to inform a streamlined structure. The team used what we learned to rebuild the filters and clear out years of one-off additions. After the redesign, we stopped seeing the confusion that had previously surfaced regularly, and we set the stage for new filters that would remain clear and usable.</p>
+  <ul class="facts">
+    <li><b>My role</b>Lead researcher: study design, analysis and recommendations. A research assistant supported recruiting.</li>
+    <li><b>Methods</b>Nomenclature review, open card sort, closed card sort</li>
+  </ul>
 </div></div></header>
 
 <main class="wrap"><div class="cs">
+
+<section>
+  <h2>The problem</h2>
+  <p>DonorsChoose is a multi-sided charitable fundraising platform that allows individuals to donate directly to public school classrooms. One of DonorsChoose&rsquo;s greatest strengths is the control donors have over which classrooms, projects, and materials they support. That control comes from the site&rsquo;s many search filters, like location, grade level, subject and resource type. Want to help 9th graders in a high-need school district get art supplies? You can do that thanks to the search filters. And with more than 97,000 projects on the site at the time of this writing, filtering is key to turning browsing into donating.</p>
+  <p>But research had shown, time and again, that people struggled to make sense of the filters as presented, especially since many were nested under ambiguous category headings (like a catch-all called &ldquo;Show Only&rdquo;). Usage data backed this up: some options, like &ldquo;Applied Learning,&rdquo; were barely used at all.</p>
+  <p>Over the years, the search filters ballooned as one-off filters were squeezed into the existing structure to meet short-term business goals, like Parent Involvement. And since filters were tied strongly to revenue, many teams around the organization had a vested interest. Any change required rigorous research and widespread buy-in.</p>
+  <div class="duo">
+  <figure class="phone"><a href="img/filters-mobile-old.png"><img src="img/filters-mobile-old-phone.png" alt="The old DonorsChoose search filters on mobile: Subject, Funding, Age Group and Requests For" loading="lazy"></a>
+    <figcaption>The old search filters on mobile.</figcaption></figure>
+  <figure class="diagram"><svg class="tree" viewBox="0 0 627 444" width="627" height="444" role="img" aria-label="Sitemap of the old Show Only filter: distance learning, match offers with a filter for each matching funder, never before funded teachers, projects with no donations, more than half of students from low-income households, fully funded projects, rural schools, and teachers celebrating a birthday today">
+<g fill="none" stroke-width="1.5" opacity=".55" style="stroke:var(--soft)">
+<path d="M133 222H157"/>
+<path d="M157 38V406"/>
+<path d="M157 38H181"/>
+<path d="M157 84H181"/>
+<path d="M157 176H181"/>
+<path d="M157 222H181"/>
+<path d="M157 268H181"/>
+<path d="M157 314H181"/>
+<path d="M157 360H181"/>
+<path d="M157 406H181"/>
+<path d="M199 102V130H221"/>
+</g>
+<rect x="20" y="200" width="113" height="44" rx="10" style="fill:var(--blue)"/>
+<text x="76.5" y="222.0" text-anchor="middle" dominant-baseline="central" font-weight="600" font-size="15" style="fill:var(--bg)">Show Only</text>
+<rect x="181" y="20" width="151" height="36" rx="8" style="fill:var(--tint);stroke:var(--rule)"/>
+<text x="195" y="38.0" dominant-baseline="central" font-size="15" style="fill:var(--ink)">Distance learning</text>
+<rect x="181" y="66" width="117" height="36" rx="8" style="fill:var(--tint);stroke:var(--rule)"/>
+<text x="195" y="84.0" dominant-baseline="central" font-size="15" style="fill:var(--ink)">Match offers</text>
+<rect x="221" y="112" width="258" height="36" rx="8" fill="none" stroke-dasharray="4 4" opacity=".8" style="stroke:var(--soft)"/>
+<text x="235" y="130.0" dominant-baseline="central" font-size="15" font-style="italic" style="fill:var(--soft)">A filter for each matching funder</text>
+<rect x="181" y="158" width="241" height="36" rx="8" style="fill:var(--tint);stroke:var(--rule)"/>
+<text x="195" y="176.0" dominant-baseline="central" font-size="15" style="fill:var(--ink)">Never before funded teachers</text>
+<rect x="181" y="204" width="215" height="36" rx="8" style="fill:var(--tint);stroke:var(--rule)"/>
+<text x="195" y="222.0" dominant-baseline="central" font-size="15" style="fill:var(--ink)">Projects with no donations</text>
+<rect x="181" y="250" width="426" height="36" rx="8" style="fill:var(--tint);stroke:var(--rule)"/>
+<text x="195" y="268.0" dominant-baseline="central" font-size="15" style="fill:var(--ink)">More than half of students from low-income households</text>
+<rect x="181" y="296" width="177" height="36" rx="8" style="fill:var(--tint);stroke:var(--rule)"/>
+<text x="195" y="314.0" dominant-baseline="central" font-size="15" style="fill:var(--ink)">Fully funded projects</text>
+<rect x="181" y="342" width="123" height="36" rx="8" style="fill:var(--tint);stroke:var(--rule)"/>
+<text x="195" y="360.0" dominant-baseline="central" font-size="15" style="fill:var(--ink)">Rural schools</text>
+<rect x="181" y="388" width="296" height="36" rx="8" style="fill:var(--tint);stroke:var(--rule)"/>
+<text x="195" y="406.0" dominant-baseline="central" font-size="15" style="fill:var(--ink)">Teachers celebrating a birthday today</text>
+</svg>
+    <figcaption>Part of the old filter hierarchy. &ldquo;Show Only&rdquo; held one-off filters for various initiatives, like teachers celebrating a birthday right next to a list of match donations from companies and foundations.</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <h2>Study design</h2>
+  <p><b>Research goal:</b> Assess and improve the clarity and usability of the current filter structure, without breaking what other teams relied on.</p>
+  <p>I broke the work into four phases so that each one answered a single question cleanly. That kept the findings from bleeding into each other, and it gave the team a checkpoint before anything on the site changed.</p>
+  <figure class="flowfig">
+  <ol class="flow" aria-label="Research workflow">
+    <li><b>Nomenclature review</b><span>Do people understand the labels on their own?</span></li>
+    <li><b>Open card sort</b><span>Which filters are most related and should be grouped together?</span></li>
+    <li class="decide"><i>Decision point</i><b>Stakeholder workshop</b><span>What structure does the data so far point to?</span></li>
+    <li><b>Closed card sort</b><span>Does the proposed structure map to donor expectations?</span></li>
+  </ol>
+    <figcaption>The research workflow, with the stakeholder workshop as the decision point before the closed sort.</figcaption></figure>
+  <ol class="steps">
+    <li><b>Nomenclature review</b>Before touching the structure, I isolated the labels themselves. Because filter trouble (or menu issues, for that matter) can come from the visual design, how options are grouped, and the words on each label, testing the live menu would have blurred those together.
+      <ul class="facts">
+        <li><b>Goal:</b> See whether donors understood the filter labels on their own.</li>
+        <li><b>Who:</b> 5 members of the general public who had never used or donated to DonorsChoose. Keeping familiarity with DonorsChoose low meant the labels had to make sense on their own. I screened out anyone who worked in education (an extra guard against knowing DonorsChoose) or in research, engineering or web design, so nobody came in with insider knowledge of my process. Five participants is standard for a qualitative test like this, and with two larger card sorts to follow, a small group let me prioritize depth on each label.</li>
+        <li><b>Approach:</b> I provided participants a short intro to DonorsChoose, then showed them one filter level at a time, with no menu design to lean on, working down the hierarchy. At each step, I asked people what they thought the label meant and what they&rsquo;d expect to find under it. That separated &ldquo;this label is unclear&rdquo; from &ldquo;this item is in the wrong place&rdquo; before any structuring work began.</li>
+        <li><b>Result:</b> Some of the subject areas were unclear, and participants didn&rsquo;t expect to see non-class subjects like &ldquo;Warmth, Care, and Hunger&rdquo; under this heading. &ldquo;Show Only&rdquo; confused people, as expected (one participant pointed out, &ldquo;Isn&rsquo;t every filter &lsquo;show only&rsquo;?&rdquo;). &ldquo;Age Group&rdquo; failed too. It was read, unsurprisingly, as students&rsquo; ages when the options were actually grade levels.</li>
+      </ul></li>
+  </ol>
+  <figure class="shot"><a href="img/filters-stimulus.png"><img src="img/filters-stimulus.png" alt="The old search page's filter list in a plain, neutral style: Subjects, Show Only, Age Group, Requests For, Project Type, Amount Needed, Teacher Type and School Type" loading="lazy"></a>
+    <figcaption>A stimulus mock from the nomenclature review: the old search page with the neutrally designed, unclickable filters, so participants had to judge the labels one level at a time.</figcaption></figure>
+  <ol class="steps" start="2">
+    <li><b>Open card sort</b>In an open card sort, people sort a stack of cards into groups that make sense to them and name the groups themselves. Each card was one filter option, so we could see how donors naturally group classroom needs. Starting open meant the existing structure couldn&rsquo;t anchor anyone&rsquo;s thinking.
+      <ul class="facts">
+        <li><b>Goal:</b> See how donors group the filter options when nothing guides them.</li>
+        <li><b>Who:</b> 30 donors who had used DonorsChoose minimally and only given to a teacher they knew (so, no browsing on the website). Ideally, we would have recruited people who had never used DonorsChoose before, but as a resource-constrained nonprofit, we had to be scrappy. Sourcing from our own users was cheaper than paying a recruiting panel or vendor, so we chose a group of users who&rsquo;d be less familiar with DonorsChoose as a proxy. A research assistant handled outreach and scheduling.</li>
+        <li><b>Approach:</b> I ran two sorts. The first used the broad options, like school type, funding status, resource type and subject areas such as History &amp; Civics. The second zoomed in on the subjects inside each area, like geography inside History &amp; Civics.</li>
+        <li><b>Result:</b> The arts held together almost unanimously. Math landed with economics instead of the sciences, and college prep and financial literacy had no clear home.</li>
+      </ul></li>
+  </ol>
+  <figure class="groupsfig">
+  <div class="groups" role="img" aria-label="Groups donors formed in the open card sort, strongest first. Arts about 95 percent agreement, health 85, sciences 75, sports 65, social studies 50; language and literacy, math with economics, child development and activities about 45; college and career prep and financial literacy had no clear home, under 35 percent.">
+    <div class="gh"><b>Open card sort: groups donors made on their own</b></div>
+    <div class="grp ghead"><span>Group and its cards</span><span>Donors who agreed</span></div>
+    <div class="grp"><div class="gn"><b>Arts</b><span>Music, performing arts, visual arts</span></div><span class="bar"><span style="width:95%"></span></span><span class="pct">~95%</span></div>
+    <div class="grp"><div class="gn"><b>Health</b><span>Health and wellness, nutrition education</span></div><span class="bar"><span style="width:85%"></span></span><span class="pct">~85%</span></div>
+    <div class="grp"><div class="gn"><b>Sciences</b><span>Applied, environmental and natural sciences</span></div><span class="bar"><span style="width:75%"></span></span><span class="pct">~75%</span></div>
+    <div class="grp"><div class="gn"><b>Sports</b><span>Gym and fitness, team sports</span></div><span class="bar"><span style="width:65%"></span></span><span class="pct">~65%</span></div>
+    <div class="grp"><div class="gn"><b>Social studies</b><span>Civics and government, history, geography, social sciences</span></div><span class="bar"><span style="width:50%"></span></span><span class="pct">~50%</span></div>
+    <div class="grp"><div class="gn"><b>Language and literacy</b><span>English language learning, literacy, foreign languages, literature and writing</span></div><span class="bar"><span style="width:45%"></span></span><span class="pct">~45%</span></div>
+    <div class="grp"><div class="gn"><b>Math and economics</b><span>Mathematics, economics</span></div><span class="bar"><span style="width:45%"></span></span><span class="pct">~45%</span></div>
+    <div class="grp"><div class="gn"><b>Child development</b><span>Early development, parent involvement, social emotional learning</span></div><span class="bar"><span style="width:45%"></span></span><span class="pct">~45%</span></div>
+    <div class="grp"><div class="gn"><b>Activities</b><span>Community service, extracurricular activities</span></div><span class="bar"><span style="width:45%"></span></span><span class="pct">~45%</span></div>
+    <div class="grp"><div class="gn"><b>No clear home</b><span>College and career prep, financial literacy</span></div><span class="bar none"></span><span class="pct soft">&lt;35%</span></div>
+  </div>
+    <figcaption>The categories that participants grouped together, with the level of agreement. The category headings are representative of the various titles donors created.</figcaption>
+  </figure>
+  <ol class="steps" start="3">
+    <li><b>Stakeholder workshop</b>Once we had the data from the open sort, I ran a stakeholder workshop with representatives from product, design, and partnerships to draft a new structure. There&rsquo;s never perfect agreement in a card sorting exercise, so coming to a decision is part art, part science. Some calls were easy to make, like putting music and visual arts together, which nearly every donor did on their own. Others came down to judgment. Donors grouped math with economics rather than with the sciences, but we put math and science together under STEM. This is the &ldquo;art&rdquo; part: letting the data guide you while using logic to manage a broad taxonomy. We left the workshop with a proposed structure that everyone felt good about, and we even got to cut a few options that weren&rsquo;t doing us any favors (goodbye, Other).</li>
+  </ol>
+  <figure><a href="img/filters-workshop-mural.png"><img src="img/filters-workshop-mural.png" alt="A stakeholder workshop board: proposed subject categories such as STEM, Social Studies, Health and Wellness, Art and Music, Life Skills, Literacy and Language and Extracurricular, a rubbish bin for options to drop, and a column of notes and open questions" loading="lazy"></a>
+    <figcaption>One of the workshop boards: proposed subject categories, a rubbish bin for options to drop, and open questions on the right.</figcaption></figure>
+  <ol class="steps" start="4">
+    <li><b>Closed card sort</b>The final sort was a closed card sort, in which participants sorted the same cards, but this time the category headings were defined. This was a validation step to see how strong our categories were.
+      <ul class="facts">
+        <li><b>Goal:</b> Stress-test the new structure.</li>
+        <li><b>Who:</b> 38 donors matching the same criteria as the prior sorts.</li>
+        <li><b>Approach:</b> Donors grouped the same cards into proposed categories, including STEM. Only the specific subject areas went into this round. Other categories, like school types and age (now called grade level, appropriately), were already stable, so there was nothing to re-test there.</li>
+        <li><b>Result:</b> The core groups held: the arts stayed together (agreement dipped from about 95% to 80% between the two sorts, but the difference wasn&rsquo;t significant; Fisher&rsquo;s exact test, p = .17, for the stats nerds), and math joined the sciences once there was a STEM category, which backed up the call we made in the workshop. The few weak spots each led to a change before launch. For example, donors were split on whether gym and fitness belonged with health, so that category became Health, Sports &amp; Wellness. Economics and early development never found a clear home in either sort, so we gave them the most logical one: early development went to Life Skills and economics to Social Studies.</li>
+      </ul></li>
+  </ol>
+  <figure class="groupsfig">
+  <div class="groups" role="img" aria-label="Groups in the closed card sort, strongest first. Arts about 80 percent agreement, language and literacy 65, STEM 60, health 45, social studies 40, life skills 35, activities 30; economics and early development had no clear home, under 25 percent.">
+    <div class="gh"><b>Closed card sort: groups within the proposed structure</b></div>
+    <div class="grp ghead"><span>Group and its cards</span><span>Donors who agreed</span></div>
+    <div class="grp"><div class="gn"><b>Arts</b><span>Music, visual arts, performing arts</span></div><span class="bar"><span style="width:80%"></span></span><span class="pct">~80%</span></div>
+    <div class="grp"><div class="gn"><b>Language and literacy</b><span>English language learning, literacy, literature and writing, foreign languages</span></div><span class="bar"><span style="width:65%"></span></span><span class="pct">~65%</span></div>
+    <div class="grp"><div class="gn"><b>STEM</b><span>Mathematics, applied, natural and environmental sciences</span></div><span class="bar"><span style="width:60%"></span></span><span class="pct">~60%</span></div>
+    <div class="grp"><div class="gn"><b>Health</b><span>Health education, nutrition education, mental health, gym and fitness</span></div><span class="bar"><span style="width:45%"></span></span><span class="pct">~45%</span></div>
+    <div class="grp"><div class="gn"><b>Social studies</b><span>History, geography, civics and government, social sciences</span></div><span class="bar"><span style="width:40%"></span></span><span class="pct">~40%</span></div>
+    <div class="grp"><div class="gn"><b>Life skills</b><span>College and career prep, financial literacy, social emotional learning</span></div><span class="bar"><span style="width:35%"></span></span><span class="pct">~35%</span></div>
+    <div class="grp"><div class="gn"><b>Activities</b><span>Clubs and activities, team sports, community service</span></div><span class="bar"><span style="width:30%"></span></span><span class="pct">~30%</span></div>
+    <div class="grp"><div class="gn"><b>No clear home</b><span>Economics, early development</span></div><span class="bar none"></span><span class="pct soft">&lt;25%</span></div>
+  </div>
+    <figcaption>Results from the closed sort. Each bar shows how much donors agreed on the whole group.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Outcome</h2>
+  <p>The team rebuilt the filters from our recommendations. One small but elegant improvement was changing &ldquo;Subject&rdquo; to &ldquo;Topic,&rdquo; since plenty of the options, like Warmth, Care, and Hunger, aren&rsquo;t school subjects at all. In later research on the search page, the filter confusion from earlier studies stopped appearing, and analytics no longer showed filters that almost nobody used and that served no business purpose.</p>
+  <figure class="shot"><a href="img/filters-topic-today.png"><img src="img/filters-topic-today.png" alt="Today's Topic filter: Health, Sports, &amp; Wellness; Life Skills; Literacy &amp; Language; Music &amp; The Arts; Racial Justice &amp; Representation; Social Studies; STEM; Students with Disabilities; Warmth, Care &amp; Hunger; and Professional development, followed by Grade level" loading="lazy"></a>
+    <figcaption>Some of the filters today.</figcaption></figure>
+</section>
+
+<section>
+  <h2>Tips for other researchers</h2>
+  <ul class="find">
+    <li><b>Test the words before the structure.</b> Labels and structure fail for different reasons. Testing the labels on their own first meant that by the time we card sorted, a confusing word like &ldquo;Age Group&rdquo; couldn&rsquo;t pass for a grouping problem.</li>
+    <li><b>Bring the data into the room.</b> In the workshop, the open sort settled the easy calls on its own, like music and visual arts, so we spent our time on the few cards where donors were genuinely split and where business needs might outweigh pure usability.</li>
+    <li><b>The architecture doesn&rsquo;t have to be perfect.</b> In fact, it can&rsquo;t be. Card sorts are great for getting signal and direction, but eventually you need to make a decision, launch something, and see how it performs.</li>
+  </ul>
+</section>
+
+
 <div class="next"><a class="back" href="index.html#work">Back to all work</a><a href="giving-map.html">Next: How people decide where to give</a></div>
 </div></main>
 

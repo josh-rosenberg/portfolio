@@ -148,6 +148,8 @@ figure.pair figcaption{grid-column:1/-1;margin-top:0}
 
 figure.phone{max-width:320px;margin-left:auto;margin-right:auto;text-align:center}
 figure.phone img{border:0;border-radius:0;background:none}
+figure.shot{max-width:300px;margin-left:auto;margin-right:auto}
+figure.shot figcaption{text-align:left}
 figure.diagram svg.tree{display:block;width:100%;height:auto;font-family:inherit;border:1px solid var(--rule);border-radius:12px;padding:8px;background:var(--card)}
 footer:target{animation:ping 1.8s ease-out}
 @keyframes ping{0%,35%{background:color-mix(in srgb,var(--blue) 22%,var(--field))}100%{background:var(--field)}}
@@ -187,3 +189,5 @@ figure + .steps{margin-top:32px}
 .flow li.decide{border:1.5px dashed var(--blue)}
 .flow li.decide i{display:block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
 @media (max-width:700px){.flow{grid-template-columns:minmax(0,1fr);gap:26px}.flow li:not(:last-child)::after{content:"\2193";right:auto;left:50%;top:auto;bottom:-22px;transform:translateX(-50%)}}
+
+.steps ul.facts{list-style:none;padding:0;margin:10px 0 0}.steps ul.facts li{counter-increment:none;padding:0 0 6px}.steps ul.facts li::before{content:none}.steps ul.facts b{display:inline}
