@@ -218,5 +218,5 @@ h1,h2,h3{font-weight:500;letter-spacing:-.01em}
 .feature .pic,.card .pic{background:var(--tint);border-radius:0}
 .feature .txt{padding:4px 0 0}
 .card .txt{padding:16px 0 0}
-.label{font-size:15px;color:var(--soft);margin:0 0 -6px}
+.label,.card p.label{font-size:15px;color:var(--soft);margin:0 0 -6px}
 .feature .more,.card .more{font-weight:500}
