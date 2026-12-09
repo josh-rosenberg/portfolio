@@ -2,19 +2,24 @@
 /* VOICE warm and readable: engaging to look at, easy to read
    IDEA a research wall: each project pinned up as a card with a small drawing of the kind of problem
    PICTURE neutral line drawings: two sides linked through a product in the hero; per card, the problem type
-   COLOUR white, dark ink, one soft blue field for the hero, blue accent, a touch of pencil yellow inside drawings only
+   COLOUR white, dark ink, a pale sea-blue field for the hero, ocean blue accent, a soft coral touch inside drawings only
    TYPE Hanken Grotesk, 18px body, 44px name, 600 headings
    LAYOUT hero band, intro left, marketplace drawing right; two wide feature cards; three smaller cards; phone stacks */
 :root{--h1:clamp(32px,4.2vw,44px);--h2:clamp(24px,2.8vw,30px);--h3:clamp(20px,2.2vw,24px);color-scheme:light dark;
---bg:light-dark(#ffffff,#13161c);
+--bg:light-dark(#ffffff,#12171c);
 --ink:light-dark(#1b1d22,#e9ebef);
 --soft:light-dark(#555b67,#adb3bf);
---rule:light-dark(#e2e6ec,#2a303a);
---field:light-dark(#eef3fd,#182033);
---card:light-dark(#ffffff,#181c24);
---tint:light-dark(#f5f7fb,#1c212b);
---blue:light-dark(#2350c8,#93b0ff);
---pencil:#f3c64a}
+--rule:light-dark(#e1e8ed,#29323a);
+--field:light-dark(#e9f3f9,#16222b);
+--card:light-dark(#ffffff,#171d23);
+--tint:light-dark(#f4f8fb,#1b232a);
+--blue:light-dark(#14679b,#7cc4ee);
+--pencil:#f2a58e}
+/* Terracotta palette tried Dec 8: --bg:light-dark(#fbf8f4,#171412); --ink:light-dark(#241f1c,#ece6e1); --soft:light-dark(#665d56,#b3aaa3); --rule:light-dark(#ebe2d8,#332b26); --field:light-dark(#f5e8dd,#241b16); --card:light-dark(#fffdfa,#1d1916); --tint:light-dark(#f7efe7,#221c18); --blue:light-dark(#a9472a,#ee9f7d); --pencil:#ebb79c */
+/* Green palette tried Dec 8 (not kept): --bg:light-dark(#ffffff,#121715); --ink:light-dark(#1b1d22,#e9ebef); --soft:light-dark(#555b67,#adb3bf); --rule:light-dark(#e2e8e4,#28322d); --field:light-dark(#edf6f1,#15241e); --card:light-dark(#ffffff,#171d1a); --tint:light-dark(#f4f8f5,#1a221f); --blue:light-dark(#1d6b4f,#7fd1aa); --pencil:#e59a74 */
+/* Original palette (blue + pencil yellow), to restore swap these back in:
+--bg:light-dark(#ffffff,#13161c); --rule:light-dark(#e2e6ec,#2a303a); --field:light-dark(#eef3fd,#182033);
+--card:light-dark(#ffffff,#181c24); --tint:light-dark(#f5f7fb,#1c212b); --blue:light-dark(#2350c8,#93b0ff); --pencil:#f3c64a */
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
